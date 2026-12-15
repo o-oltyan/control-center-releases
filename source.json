@@ -16,6 +16,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.5.1",
+          "buildVersion": "60",
+          "date": "2026-12-15",
+          "localizedDescription": "## What's new\n\n### Flagged tasks keep going\n- **Continue in a new session.** When Claude's safeguards flag a turn, every later message in that session gets flagged too. The task now shows a banner with \"Continue in a new session\" (on the iPhone it's also in the task's model menu). It starts a fresh Claude session for the same task, worktree and PR, and hands it the conversation as you saw it: your messages, Claude's replies, the approved plan and the files edited. Whatever is in the reply box goes along. The task's history stays where it is.\n\n### Fits the screen\n- Task cards with many PRs no longer push the list off the screen: chips wrap, and past three PRs they collapse into \"+N PRs\".\n- Review replies to approve sit in a card that scrolls and collapses, so the chat and reply box stay visible.\n\n### Your text stays put\n- Unsent text survives switching tasks: replies (and attachments on the iPhone), answers to questions, plan feedback and comments, review replies.\n- iPhone: tapping outside the field you're typing in closes the keyboard.\n\n### Restarts\n- Updating or quitting the app while Claude is working no longer leaves tasks paused: they carry on by themselves when Control Center opens again.\n\n### Pull requests\n- Checks you name in Settings (e.g. \"Backend counterpart merged\") never count as failing.",
+          "downloadURL": "https://github.com/o-oltyan/control-center-releases/releases/download/v0.5.1/ControlCenterRemote-0.5.1.ipa",
+          "size": 1419217,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "56",
           "date": "2026-11-27",
